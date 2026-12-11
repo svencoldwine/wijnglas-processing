@@ -13,7 +13,7 @@ void draw() {
   rectMode(CENTER);
   rect(x, y, 120, 25);
   
-  arc(x, y + 12, 120, 120, 120, 0, PI);
+  arc(x, y + 12, 120, 120, 0, PI);
   
   rect(x, y + 12 + 60 + 60, 45, 120);
   
